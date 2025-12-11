@@ -1,0 +1,19 @@
+# --- Gradle (Tego brakowało!) ---
+.gradle/
+build/
+gradlew
+gradlew.bat
+
+# --- Java ---
+*.class
+*.jar
+*.war
+
+# --- IntelliJ IDE (Ignoruj wszystko w .idea) ---
+.idea/
+*.iml
+out/
+
+# --- Inne ---
+*.log
+.DS_Store
