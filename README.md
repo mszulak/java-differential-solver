@@ -1,0 +1,1 @@
+A Java-based implementation of the Finite Element Method to solve one-dimensional differential equations.
